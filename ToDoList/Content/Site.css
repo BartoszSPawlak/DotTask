@@ -1,0 +1,200 @@
+﻿body {
+    background-color: #3b82f6;
+}
+
+
+.overal-div {
+    min-height: 100vh;
+    background-color: #3b82f6;
+    color: rgb(0, 0, 0);
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+
+.custom-box {
+    min-width: 400px;
+    border-radius: 0.75rem;
+    background-color: white;
+    margin: 30px auto;
+    position: absolute;
+    left: 50%;
+    margin-left: -192px;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+    padding-bottom: 1.5rem;
+}
+
+.custom-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+}
+
+.custom-heading {
+    font-size: 28px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.custom-subheading {
+    font-size: 25px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ---- Add Button (with +) ---- */
+.add-button {
+    background-color: #3b82f6;
+    border-radius: 1.5rem;
+    border: 1px solid #3b82f6;
+    padding-bottom: 1px;
+    width: 2.75rem;
+    height: 2.75rem;
+    color: white;
+    padding-bottom: 0.25rem;
+    padding-left: -1.5px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    margin-top: 1.25rem;
+    font-weight: 400;
+    transition: all 0.3s ease;
+    margin-left: 0.5rem;
+}
+
+.add-button:hover {
+    background-color: white;
+    color: #3b82f6;
+    border-color: #3b82f6;
+}
+
+/* ---- ToDo List ---- */
+ul {
+    padding: 0;
+}
+
+.todo-item {
+    list-style-type: none;
+    border-bottom: 1px solid gray;
+    padding: 10px 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+}
+
+.todo-item span {
+    flex-grow: 1;
+}
+
+.todo-item button {
+    margin-left: 8px;
+}
+
+.doneTodoItem {
+    text-decoration: line-through;
+}
+
+.hide-button {
+    display: none;
+}
+
+/* ---- Dropdown list ---- */
+[class^="delete-button-"],
+[class^="done-button-"],
+[class^="edit-button-"] {
+    margin-left: 0.5rem;
+    font-size: 0.75rem;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #3b82f6;
+    border-radius: 0.25rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    color: #3b82f6;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    background-color: transparent;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+[class^="delete-button-"]:hover,
+[class^="done-button-"]:hover,
+[class^="edit-button-"]:hover{
+    color: #fff;
+    background-color: #3b82f6;
+}
+
+.select2-container--default .select2-selection--single {
+    border: 1px solid #3b82f6;
+    background-color: white;
+    color: #3b82f6;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+.select2-selection--single:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
+}
+
+.select2-container--default .select2-results__option--highlighted[aria-selected] {
+    background-color: #3b82f6;
+    color: white;
+}
+
+/* ---- Form ---- */
+#add-form {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.input-field {
+    border: 1px solid #3b82f6;
+    border-radius: 4px;
+    padding: 8px;
+    width: 80%;
+    box-sizing: border-box;
+    display: none;
+}
+
+.input-field::placeholder {
+    color: #999;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
+}
+
+.submit-button {
+    border: 1px solid #3b82f6;
+    border-radius: 4px;
+    color: #3b82f6;
+    background-color: transparent;
+    padding: 7px 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: none;
+}
+
+.submit-button:hover:enabled {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.submit-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
